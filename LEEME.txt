@@ -1,0 +1,10 @@
+Escáner de libros (PWA)
+
+1. Descomprime esta carpeta.
+2. Súbela entera a un alojamiento con HTTPS: por ejemplo Netlify Drop, GitHub Pages o tu propio servidor.
+3. Abre la dirección en el móvil e instálala:
+   - iPhone (Safari): Compartir > Añadir a pantalla de inicio.
+   - Android (Chrome): menú > Instalar aplicación.
+
+Abrir index.html directamente desde el móvil no basta: la cámara y la instalación necesitan HTTPS.
+Los libros se guardan solo en el navegador de ese móvil. Si borras sus datos, se pierden: exporta el PDF al terminar.
